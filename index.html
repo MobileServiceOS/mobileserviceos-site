@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0a0a0a" />
 
 <title>Mobile Service OS | Operating System for Mobile Tire &amp; Roadside Businesses</title>
-<meta name="description" content="Mobile Service OS is the operating system for mobile tire and roadside businesses. Quote calls, log roadside jobs, track tire inventory, send invoices, and manage technicians from one mobile first platform. Start your 14-day free trial." />
-<meta name="keywords" content="mobile tire business software, roadside assistance software, mobile tire repair app, mobile tire technician software, roadside tire service software, mobile tire inventory tracking, flat tire dispatch software, emergency roadside tire app, mobile tire invoice app, same day tire service software" />
+<meta name="description" content="Mobile Service OS is the operating system for mobile tire and roadside businesses. Quote calls, log roadside jobs, track tire inventory, send invoices, and manage technicians from one mobile first platform. Start your 14-day free trial. Available on the App Store and on any phone." />
+<meta name="keywords" content="mobile tire business software, roadside assistance software, mobile tire repair app, mobile tire technician software, roadside tire service software, mobile tire inventory tracking, flat tire dispatch software, emergency roadside tire app, mobile tire invoice app, same day tire service software, mobile tire app for iphone, roadside assistance app app store, mobile tire ios app, tire service app download" />
 <meta name="author" content="Mobile Service OS" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <link rel="canonical" href="https://mobileserviceos.app/" />
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Mobile Service OS" />
 <meta property="og:title" content="Mobile Service OS | Built for Mobile Tire &amp; Roadside Businesses" />
-<meta property="og:description" content="The operating system for mobile tire and roadside businesses. Quote calls, track inventory, dispatch technicians, invoice on site. Start your 14-day free trial." />
+<meta property="og:description" content="The operating system for mobile tire and roadside businesses. Quote calls, track inventory, dispatch technicians, invoice on site. Start your 14-day free trial. Available on the App Store and on any phone." />
 <meta property="og:url" content="https://mobileserviceos.app/" />
 <meta property="og:image" content="https://mobileserviceos.app/logo.png" />
 <meta property="og:image:alt" content="Mobile Service OS logo" />
@@ -25,7 +25,7 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Mobile Service OS | Operating System for Mobile Tire &amp; Roadside Businesses" />
-<meta name="twitter:description" content="Run your mobile tire and roadside business from one platform. Quote calls, log jobs, track inventory, invoice on site. Start your 14-day free trial." />
+<meta name="twitter:description" content="Run your mobile tire and roadside business from one platform. Quote calls, log jobs, track inventory, invoice on site. Start your 14-day free trial. Available on the App Store and on any phone." />
 <meta name="twitter:image" content="https://mobileserviceos.app/logo.png" />
 
 <!-- Favicons & PWA -->
@@ -703,12 +703,47 @@
   html { scroll-behavior: smooth; }
   section[id] { scroll-margin-top: 80px; }
 
+  /*  App Store badge
+     Apple's official artwork, used unmodified per the App Store
+     marketing guidelines. Only size and clear space are ours to set:
+     minimum 40px tall, with clear space of at least 1/10 the badge
+     height on every side. Never restyle the badge itself. */
+  .appstore-badge {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    line-height: 0;
+    border-radius: 9px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+  .appstore-badge img {
+    display: block;
+    height: 48px;
+    width: auto;
+  }
+  .appstore-badge:hover { transform: translateY(-1px); opacity: 0.88; }
+  .appstore-badge:focus-visible {
+    outline: 2px solid var(--gold-bright, #f0c75e);
+    outline-offset: 3px;
+  }
+  .appstore-badge-sm img { height: 44px; }
+
+  /*  Plan-card badge sits under the primary CTA, centered.  */
+  .plan-appstore {
+    align-self: center;
+    margin-top: 2px;
+  }
+
   /*  Mobile-specific audit fixes  */
   @media (max-width: 600px) {
     .hero { padding-block: 56px 40px !important; }
     .hero-inner { padding-inline: 20px !important; }
     .cta-row { flex-direction: column !important; align-items: stretch !important; }
     .cta-row .btn { width: 100% !important; }
+    /* The stretch above would smear the badge across the row; the
+       badge has a fixed aspect ratio, so center it instead. */
+    .cta-row .appstore-badge { align-self: center !important; }
+    .cta-row .appstore-badge img { height: 46px !important; }
     .strip-inner { font-size: 12px !important; gap: 6px 10px !important; }
     .strip-inner .dotdiv { display: none !important; }
     .hero-meta {
@@ -740,9 +775,11 @@
   "name": "Mobile Service OS",
   "applicationCategory": "BusinessApplication",
   "applicationSubCategory": "Mobile Tire and Roadside Service Software",
-  "operatingSystem": "Web, iOS, Android (PWA)",
-  "description": "Mobile Service OS is the operating system built only for mobile tire and roadside businesses. Quote calls, log roadside jobs, track tire inventory, send invoices, request reviews, and manage technicians from one mobile first platform. Free to start; Pro unlocks the full platform for $35 a month with a 14-day free trial. Cancel anytime.",
+  "operatingSystem": "iOS, Web, Android (PWA)",
+  "description": "Mobile Service OS is the operating system built only for mobile tire and roadside businesses. Quote calls, log roadside jobs, track tire inventory, send invoices, request reviews, and manage technicians from one mobile first platform. Available on the Apple App Store for iPhone and installable to the home screen on any phone. Free to start; Pro unlocks the full platform for $35 a month with a 14-day free trial. Cancel anytime.",
   "url": "https://mobileserviceos.app",
+  "installUrl": "https://apps.apple.com/app/id6789158630",
+  "downloadUrl": "https://apps.apple.com/app/id6789158630",
   "offers": [
     {
       "@type": "Offer",
@@ -770,9 +807,36 @@
     "Pending Tire Job Payment Tracking",
     "Mobile Tire Technician Attribution",
     "Tire Service Profit Dashboard",
+    "iPhone App on the Apple App Store",
     "Install on Home Screen",
     "Role Based Access for Roadside Teams"
   ]
+}
+</script>
+
+<!-- Schema: MobileApplication (iOS) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Mobile Service OS",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "iOS",
+  "description": "The iPhone app for Mobile Service OS, the operating system for mobile tire and roadside businesses. Quote calls, log roadside jobs, track tire inventory, and invoice on site. New accounts start with a 14-day Pro trial. Subscriptions are managed on the web at app.mobileserviceos.app.",
+  "url": "https://apps.apple.com/app/id6789158630",
+  "installUrl": "https://apps.apple.com/app/id6789158630",
+  "downloadUrl": "https://apps.apple.com/app/id6789158630",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free to download. Free plan is free forever; Pro is $35 a month and is purchased on the web at app.mobileserviceos.app."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mobile Service OS",
+    "url": "https://mobileserviceos.app"
+  }
 }
 </script>
 
@@ -795,7 +859,7 @@
       "name": "Is Mobile Service OS really free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The Free plan is free forever with no card required. You can quote calls, log roadside jobs, keep a job history and customer list, add tire inventory manually, and send clean invoices. Pro unlocks the full operating system for $35 a month and every new account starts with a 14-day free trial of Pro. Cancel anytime before day 15 and you are never charged."
+        "text": "Yes. The Free plan is free forever with no card required. You can quote calls, log roadside jobs, keep a job history and customer list, add tire inventory manually, and send clean invoices. Pro unlocks the full operating system for $35 a month and every new account starts with a 14-day free trial of Pro. When the trial ends you drop to Free automatically with all your data intact — nothing charges unless you choose to subscribe."
       }
     },
     {
@@ -811,7 +875,15 @@
       "name": "Can I install Mobile Service OS on my phone in the field?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Mobile Service OS installs straight to the home screen on any phone your technicians use. No App Store, no Google Play, no downloads. It launches like a native app and updates instantly so your roadside crew is always on the latest version."
+        "text": "Yes. Mobile Service OS is on the Apple App Store for iPhone, and installs straight to the home screen on any phone your technicians use. Both run the same platform on the same account, so a tech on iPhone and a tech on Android are always on the same job list."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an iPhone app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Mobile Service OS is available on the Apple App Store. Download it, sign in with your account, and you're on the same live data as everyone else on your crew. You can also create an account directly in the app — new accounts start with a 14-day Pro trial. Subscriptions are managed on the web at app.mobileserviceos.app."
       }
     },
     {
@@ -904,6 +976,9 @@
     <div class="cta-row">
       <a class="btn btn-gold btn-lg" href="https://app.mobileserviceos.app">Start Your 14-Day Free Trial</a>
       <a class="btn btn-outline btn-lg" href="#screenshots">See It in Action</a>
+      <a class="appstore-badge" href="https://apps.apple.com/app/id6789158630" target="_blank" rel="noopener">
+        <img src="app-store-badge.svg" alt="Download Mobile Service OS on the App Store" width="144" height="48" />
+      </a>
     </div>
     <div class="hero-trust" style="margin-top:14px;font-size:13px;color:rgba(255,255,255,0.5);">
       14-day free trial · Cancel anytime · Built for mobile tire operators
@@ -1098,7 +1173,7 @@
       <article class="feature">
         <div class="feature-icon">📲</div>
         <h3>Install on Home Screen</h3>
-        <p>Installs straight to every technician's phone. No App Store, no Google Play, no waiting on updates from the side of I‑95.</p>
+        <p>Download from the App Store on iPhone, or install to the home screen on any phone in one tap.</p>
       </article>
       <article class="feature">
         <div class="feature-icon">🔐</div>
@@ -1265,16 +1340,20 @@
 <section class="section pwa" aria-labelledby="pwa-title">
   <div class="section-inner pwa-inner">
     <div>
-      <span class="kicker gold-kicker">Progressive Web App</span>
-      <h2 id="pwa-title">Built for the shoulder of the road, not the app store.</h2>
-      <p class="section-sub">No download, no review process, no waiting on a developer to push an update. Mobile Service OS installs straight to your phone's home screen and stays current on every truck.</p>
+      <span class="kicker gold-kicker">iPhone App &amp; Progressive Web App</span>
+      <h2 id="pwa-title">On the App Store, or straight to your home screen.</h2>
+      <p class="section-sub">Download it from the App Store on iPhone, or install it to any phone's home screen in one tap. Same platform, same data, same login — whichever way your crew works.</p>
       <ul class="checklist">
         <li>Installs on every tech's home screen in one tap</li>
-        <li>No App Store or Google Play required</li>
+        <li>On the App Store for iPhone</li>
+        <li>Or install to the home screen on any phone, no download</li>
         <li>Mobile first interface for one handed use on a call</li>
         <li>Updates ship instantly to every technician</li>
         <li>Designed for working out of a tire service truck</li>
       </ul>
+      <a class="appstore-badge" href="https://apps.apple.com/app/id6789158630" target="_blank" rel="noopener" style="margin-top:22px;">
+        <img src="app-store-badge.svg" alt="Download Mobile Service OS on the App Store" width="144" height="48" />
+      </a>
     </div>
     <div class="pwa-visual" aria-hidden="true">
       <div class="install-card">
@@ -1319,6 +1398,9 @@
           <li>Today's jobs &amp; revenue</li>
         </ul>
         <a class="btn btn-outline" href="https://app.mobileserviceos.app">Get Started Free</a>
+        <a class="appstore-badge appstore-badge-sm plan-appstore" href="https://apps.apple.com/app/id6789158630" target="_blank" rel="noopener">
+          <img src="app-store-badge.svg" alt="Download Mobile Service OS on the App Store" width="132" height="44" />
+        </a>
       </article>
       <article class="plan plan-pro">
         <div class="plan-badge">Most Popular</div>
@@ -1343,6 +1425,9 @@
           <li>Best-selling tire &amp; expense analytics</li>
         </ul>
         <a class="btn btn-gold" href="https://app.mobileserviceos.app">Start 14-Day Free Trial</a>
+        <a class="appstore-badge appstore-badge-sm plan-appstore" href="https://apps.apple.com/app/id6789158630" target="_blank" rel="noopener">
+          <img src="app-store-badge.svg" alt="Download Mobile Service OS on the App Store" width="132" height="44" />
+        </a>
       </article>
     </div>
     <p style="text-align:center;margin-top:24px;font-size:12.5px;color:rgba(255,255,255,0.45);max-width:560px;margin-left:auto;margin-right:auto;line-height:1.6;">
@@ -1365,7 +1450,7 @@
       </details>
       <details style="border-top:1px solid rgba(255,255,255,0.08);padding:6px 0;">
         <summary style="padding:16px 4px;font-size:15px;font-weight:700;color:#fff;cursor:pointer;list-style:none;position:relative;padding-right:30px;">Is it free, and how does the trial work?</summary>
-        <p style="padding:0 4px 18px 4px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0;">The Free plan is free forever, no card required — quote calls, log jobs, keep a customer list and job history, add inventory manually, and send clean invoices. Pro unlocks the full platform (profit dashboard, payouts, branded invoices, inventory intelligence, and your whole crew) for $35 a month. Every new account starts with a 14-day free trial of Pro — cancel before day 15 and you're never charged; if you keep it, you stay on Pro, otherwise you drop to Free with all your data intact.</p>
+        <p style="padding:0 4px 18px 4px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0;">The Free plan is free forever, no card required — quote calls, log jobs, keep a customer list and job history, add inventory manually, and send clean invoices. Pro unlocks the full platform (profit dashboard, payouts, branded invoices, inventory intelligence, and your whole crew) for $35 a month. Every new account starts with a 14-day free trial of Pro. When the trial ends you drop to Free automatically with all your data intact — nothing charges unless you choose to subscribe.</p>
       </details>
       <details style="border-top:1px solid rgba(255,255,255,0.08);padding:6px 0;">
         <summary style="padding:16px 4px;font-size:15px;font-weight:700;color:#fff;cursor:pointer;list-style:none;position:relative;padding-right:30px;">Is this software only for mobile tire and roadside businesses?</summary>
@@ -1373,7 +1458,11 @@
       </details>
       <details style="border-top:1px solid rgba(255,255,255,0.08);padding:6px 0;">
         <summary style="padding:16px 4px;font-size:15px;font-weight:700;color:#fff;cursor:pointer;list-style:none;position:relative;padding-right:30px;">Can I install Mobile Service OS on my phone in the field?</summary>
-        <p style="padding:0 4px 18px 4px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0;">Yes. Mobile Service OS installs straight to the home screen on any phone your technicians use. No App Store, no Google Play, no downloads. It launches like a native app and updates instantly so your roadside crew is always on the latest version.</p>
+        <p style="padding:0 4px 18px 4px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0;">Yes. Mobile Service OS is on the Apple App Store for iPhone, and installs straight to the home screen on any phone your technicians use. Both run the same platform on the same account, so a tech on iPhone and a tech on Android are always on the same job list.</p>
+      </details>
+      <details style="border-top:1px solid rgba(255,255,255,0.08);padding:6px 0;">
+        <summary style="padding:16px 4px;font-size:15px;font-weight:700;color:#fff;cursor:pointer;list-style:none;position:relative;padding-right:30px;">Is there an iPhone app?</summary>
+        <p style="padding:0 4px 18px 4px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0;">Yes. Mobile Service OS is available on the Apple App Store. Download it, sign in with your account, and you're on the same live data as everyone else on your crew. You can also create an account directly in the app — new accounts start with a 14-day Pro trial. Subscriptions are managed on the web at app.mobileserviceos.app.</p>
       </details>
       <details style="border-top:1px solid rgba(255,255,255,0.08);padding:6px 0;">
         <summary style="padding:16px 4px;font-size:15px;font-weight:700;color:#fff;cursor:pointer;list-style:none;position:relative;padding-right:30px;">Does it track tire inventory by size and brand?</summary>
@@ -1408,6 +1497,9 @@
     <div class="cta-row center">
       <a class="btn btn-gold btn-lg" href="https://app.mobileserviceos.app">Start Your 14-Day Free Trial</a>
       <a class="btn btn-outline btn-lg" href="#screenshots">See It in Action</a>
+      <a class="appstore-badge" href="https://apps.apple.com/app/id6789158630" target="_blank" rel="noopener">
+        <img src="app-store-badge.svg" alt="Download Mobile Service OS on the App Store" width="144" height="48" />
+      </a>
     </div>
     <div style="margin-top:14px;font-size:13px;color:rgba(255,255,255,0.5);">
       14-day free trial · Cancel anytime · Built for mobile tire operators
@@ -1438,6 +1530,11 @@
       <a href="mailto:info@mobileserviceos.app">Contact</a>
     </nav>
     <div class="footer-meta">
+      <div style="margin-bottom:14px;">
+        <a class="appstore-badge appstore-badge-sm" href="https://apps.apple.com/app/id6789158630" target="_blank" rel="noopener">
+          <img src="app-store-badge.svg" alt="Download Mobile Service OS on the App Store" width="132" height="44" />
+        </a>
+      </div>
       <span>© <span id="year">2026</span> Mobile Service OS. All rights reserved.</span>
     </div>
   </div>
