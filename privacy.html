@@ -95,7 +95,7 @@
 <main class="legal">
   <a class="legal-back" href="/">← Back to home</a>
   <h1>Privacy Policy</h1>
-  <p class="legal-meta">Effective May 26, 2026 · Last updated July 31, 2026</p>
+  <p class="legal-meta">Effective May 26, 2026 · Last updated August 10, 2026</p>
 
   <p>
     Mobile Service OS ("we", "our", "the service") is software for mobile tire and roadside service operators. This policy explains what we collect, how we use it, who we share it with, and your rights.
@@ -107,6 +107,7 @@
     <li><strong>Account information.</strong> Email address, name, business name, and authentication credentials (managed by Firebase Authentication).</li>
     <li><strong>Business data.</strong> Service pricing, inventory, expenses, and other settings you configure.</li>
     <li><strong>Customer data you enter.</strong> Names, phone numbers, addresses, vehicle information, photos, and notes about the customers you serve.</li>
+    <li><strong>Tire sidewall photos.</strong> When you use the tire sidewall scan feature, the photo you capture is sent to our AI provider (Anthropic) to read the brand, model, and size printed on the tire. These photos are used only to fill in those tire details; they are <strong>not</strong> saved to our storage and are not retained by the provider after processing.</li>
     <li><strong>Payment information.</strong> Handled entirely by Stripe. We do not store credit card numbers on our servers; we receive only subscription status and customer identifiers from Stripe.</li>
   </ul>
 
@@ -133,6 +134,7 @@
   <ul>
     <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Functions, Cloud Storage, Hosting) — primary data storage and authentication.</li>
     <li><strong>Stripe</strong> — payment processing for subscriptions. See <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe's privacy policy</a>.</li>
+    <li><strong>Anthropic, PBC</strong> — AI processing for the tire sidewall scan feature; receives the tire photo you capture to read its brand, model, and size; does not store the image or use it to train its models.</li>
     <li><strong>Cloudflare</strong> — edge infrastructure for supporting services.</li>
     <li><strong>GitHub Pages</strong> — static hosting of the public website and the app shell.</li>
   </ul>
