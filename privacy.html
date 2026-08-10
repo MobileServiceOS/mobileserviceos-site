@@ -132,11 +132,14 @@
   <h2>4. Service providers we use</h2>
   <p>To operate the service, we rely on the following third parties, who process data on our behalf:</p>
   <ul>
-    <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Functions, Cloud Storage, Hosting) — primary data storage and authentication.</li>
+    <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Functions, Cloud Storage, Hosting, and Cloud Messaging for push notifications) — primary data storage, authentication, and push delivery.</li>
+    <li><strong>Google Sign-In</strong> — optional authentication provider, if you choose to sign in with Google.</li>
+    <li><strong>Apple Push Notification service (APNs)</strong> — delivering push notifications to iOS devices.</li>
     <li><strong>Stripe</strong> — payment processing for subscriptions. See <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe's privacy policy</a>.</li>
+    <li><strong>Twilio</strong> — sending text messages and routing calls, if you enable and connect messaging features; receives the recipient's phone number and message content to deliver on your behalf.</li>
     <li><strong>Anthropic, PBC</strong> — AI processing for the tire sidewall scan feature; receives the tire photo you capture to read its brand, model, and size; does not store the image or use it to train its models.</li>
-    <li><strong>Cloudflare</strong> — edge infrastructure for supporting services.</li>
-    <li><strong>GitHub Pages</strong> — static hosting of the public website and the app shell.</li>
+    <li><strong>OpenStreetMap Nominatim</strong> — one-time address lookup when you tap "Use my location".</li>
+    <li><strong>GitHub Pages</strong> — static hosting of the public website.</li>
   </ul>
   <p>Each provider has its own privacy commitments. We choose providers that maintain industry-standard security practices.</p>
 
